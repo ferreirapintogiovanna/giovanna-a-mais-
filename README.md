@@ -8,6 +8,7 @@
 </div>
 
 ## 🙋‍♂️ Sobre Mim
+<img src="URL_IMAGEM" width="450" alt="GIF" style="border-radius: 0px;"/>
 
 - 🔭 Atualmente trabalhando em projetos open source
 - 🌱 Atualmente aprendendo React e Next.js
